@@ -12,5 +12,15 @@ Hierna hebben we samen een stemming gedaan voor ieder om te kijken welk ontwerp 
 
 https://www.figma.com/file/w3oed2NLvW3y0TmIoTwRDM/Squadpage-FDND?node-id=0%3A1&t=GcjJav4SScA8N5WQ-1
 
+### Bouwen
+***
+
+In de bouwfase ben ik begonnen met het forken van de leertaak en gecloned op mijn systeem. Ik heb npm install uitgevoerd om express inclusief alle afhankelijkheden te installeren. Hierna he ik de files van mijn visitekaartje gekopieerd naar deze leertaak om met NODE en JSON aan de slag te kunnen.
+
+Voor het bouwen van de homepage ben ik de fout ingegaan door te beginnen met desktopversie. Want hierdoor ging het responsive maken van de squad page mij een stuk moeilijker af. Voor alle vector elementen in de homepage heb ik ze stuk voor stuk ingeladen als SVG en allemaal neergezet als position: absolute waardoor ik hierna met een beetje puzzelen ze allemaal op de goede plek had staan.
+
+Voor het indelen van de members op data heb ik het code voorbeeld van Justus gebruikt om een forEach te maken. 
+
+
 
 
