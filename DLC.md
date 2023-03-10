@@ -21,6 +21,8 @@ Voor het bouwen van de homepage ben ik de fout ingegaan door te beginnen met des
 
 Voor het indelen van de members op data heb ik het code voorbeeld van Justus gebruikt om een forEach te maken. 
 
+In de integreer fase heb ik mijn squad page online gepubliceerd met cyclic. Dit heb ik gedaan door middel van een nieuwe app aan te maken op cyclic. Ik heb cyclic gekoppeld aan de juiste repo en vervolgens komt hier een unieke link uit. Deze url heb ik toegevoegd in mijn GitHub.
+
 
 
 
