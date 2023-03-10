@@ -6,7 +6,7 @@ Voor deze leertaak zijn we begonnen met het inventariseren van de opdracht. We h
 ### Ontwerpen
 ***
 
-In de ontwerpfase moesten we 1 idee kiezen uit de lijst die we hadden gemaakt. Ik had gekozen voor het onderwerp relatie-status. Hiervoor heb ik 8 schetsen gemaakt om mijn squad page te ontwerpen. Zie mijn schetsen hieronder:
+In de ontwerpfase moesten we 1 idee kiezen uit de lijst die we hadden gemaakt. Ik had gekozen voor het onderwerp relatie-status. Hiervoor heb ik 8 schetsen gemaakt om mijn squad page te ontwerpen. Zie hieronder mijn schetsen:
 
 Hierna hebben we samen een stemming gedaan voor ieder om te kijken welk ontwerp het beste was. Dit draaide dan om creativiteit en haalbaarheid. Mijn uitkomst was de eerste schets en dit heb ik uitgewerkt in Figma. Al snel kwam ik erachter dat dit idee niet haalbaar was voor mij en had ik het idee een klein beetje aangepast. Ik he er eerst een homepage van gemaakt. (Dit bedoelt als inkoppertje) Zie hieronder mijn digitale schetsen:
 
