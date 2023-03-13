@@ -8,6 +8,14 @@ Voor deze leertaak zijn we begonnen met het inventariseren van de opdracht. We h
 
 In de ontwerpfase moesten we 1 idee kiezen uit de lijst die we hadden gemaakt. Ik had gekozen voor het onderwerp relatie-status. Hiervoor heb ik 8 schetsen gemaakt om mijn squad page te ontwerpen. Zie hieronder mijn schetsen:
 
+![1-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667569-2ab67945-e66b-49e8-9897-7cee24bef47e.png)
+![2-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667603-fc13c695-6ed8-4771-944e-33be2aaf2bb4.png)
+![3-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667621-a50ff6d2-2baf-438a-b6bd-7b465fb7ff8b.png)
+![4-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667635-d311d76f-646a-4ace-8b8d-9c2bd3c5874f.png)
+![5-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667657-0d0c1a5f-c0c5-4ff3-9e6d-6a2459830ac4.png)
+![6-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667695-576a4f82-7b4a-4fb5-aaff-d5ea352c21cf.png)
+
+
 Hierna hebben we samen een stemming gedaan voor ieder om te kijken welk ontwerp het beste was. Dit draaide dan om creativiteit en haalbaarheid. Mijn uitkomst was de eerste schets en dit heb ik uitgewerkt in Figma. Al snel kwam ik erachter dat dit idee niet haalbaar was voor mij en had ik het idee een klein beetje aangepast. Ik he er eerst een homepage van gemaakt. (Dit bedoelt als inkoppertje) Zie hieronder mijn digitale schetsen:
 
 https://www.figma.com/file/w3oed2NLvW3y0TmIoTwRDM/Squadpage-FDND?node-id=0%3A1&t=GcjJav4SScA8N5WQ-1
