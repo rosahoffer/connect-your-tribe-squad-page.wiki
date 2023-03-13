@@ -26,6 +26,11 @@ Voor het indelen van de members op data heb ik het code voorbeeld van Justus geb
 
 In de integreer fase heb ik mijn squad page online gepubliceerd met cyclic. Dit heb ik gedaan door middel van een nieuwe app aan te maken op cyclic. Ik heb cyclic gekoppeld aan de juiste repo en vervolgens komt hier een unieke link uit. Deze url heb ik toegevoegd in mijn GitHub.
 
+### Testen
+***
+
+In de testfase heb ik mijn squad page getest op standaard voorwaarden. Helaas laat de squad page de home afbeelding niet zien, dit is gekomen door een error. Ik heb het proberen op te lossen, maar dit mocht niet lukken. Voor de rest werkte alles wel naar toebehoren. 
+
 
 
 
