@@ -2,11 +2,12 @@
 ***
 
 Voor deze leertaak zijn we begonnen met het inventariseren van de opdracht. We hebben in team verband een lijst gemaakt met verschillende ideeën hoe we onze squad page konden inrichten. Daarna hebben we gekeken wat we allemaal kunnen doen met de WHOIS API. 
+![idee-sqaudpage-lijst](https://user-images.githubusercontent.com/112861375/226586154-1bacfe3f-ca74-4182-b4e3-86a5ac7e6268.png)
 
 ### Ontwerpen
 ***
 
-In de ontwerpfase moesten we 1 idee kiezen uit de lijst die we hadden gemaakt. Ik had gekozen voor het onderwerp relatie-status. Hiervoor heb ik 8 schetsen gemaakt om mijn squad page te ontwerpen. Zie hieronder mijn schetsen:
+In de ontwerpfase moesten we 1 idee kiezen uit de lijst die we hadden gemaakt. Ik had gekozen voor het onderwerp relatie-status. Hiervoor heb ik 6 schetsen gemaakt om mijn squad page te ontwerpen. Zie hieronder mijn schetsen:
 
 ![1-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667569-2ab67945-e66b-49e8-9897-7cee24bef47e.png)
 ![2-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667603-fc13c695-6ed8-4771-944e-33be2aaf2bb4.png)
@@ -16,7 +17,7 @@ In de ontwerpfase moesten we 1 idee kiezen uit de lijst die we hadden gemaakt. I
 ![6-squadpage-schets](https://user-images.githubusercontent.com/112861375/224667695-576a4f82-7b4a-4fb5-aaff-d5ea352c21cf.png)
 
 
-Hierna hebben we samen een stemming gedaan voor ieder om te kijken welk ontwerp het beste was. Dit draaide dan om creativiteit en haalbaarheid. Mijn uitkomst was de eerste schets en dit heb ik uitgewerkt in Figma. Al snel kwam ik erachter dat dit idee niet haalbaar was voor mij en had ik het idee een klein beetje aangepast. Ik he er eerst een homepage van gemaakt. (Dit bedoelt als inkoppertje) Zie hieronder mijn digitale schetsen:
+Hierna hebben we samen een stemming gedaan voor ieder om te kijken welk ontwerp het beste was. Dit draaide dan om creativiteit en haalbaarheid. Mijn uitkomst was de eerste schets en dit heb ik uitgewerkt in Figma. Al snel kwam ik erachter dat dit idee niet haalbaar was voor mij en had ik het idee een klein beetje aangepast. Ik heb er eerst een homepage van gemaakt. (Dit bedoelt als inkoppertje) Zie hieronder mijn digitale schetsen:
 
 https://www.figma.com/file/w3oed2NLvW3y0TmIoTwRDM/Squadpage-FDND?node-id=0%3A1&t=GcjJav4SScA8N5WQ-1
 
